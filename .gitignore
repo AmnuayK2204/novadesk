@@ -5,6 +5,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+.claude/settings.local.json
 
 # ฐานข้อมูลที่สร้างจาก npm run db:reset
 apps/api/data/*.db
